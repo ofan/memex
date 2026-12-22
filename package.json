@@ -41,7 +41,7 @@
     "compromise": "^14.15.1",
     "fast-glob": "^3.3.0",
     "openai": "^6.46.0",
-    "openclaw": "^2026.6.11",
+    "openclaw": "^2026.8.1",
     "picomatch": "^4.0.5",
     "sqlite-vec": "^0.1.7-alpha.2",
     "typebox": "1.1.39",
